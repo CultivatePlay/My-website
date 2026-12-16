@@ -46,7 +46,7 @@ function CPFloortimePage() {
   const res = window.__resources || {};
   const team = [
     { name: "Alyssa Engel", title: "OTD, OTR/L, DIR-Proficient", photo: res.alyssaPhoto, bio: "Alyssa founded Cultivate Play and holds the DIR-Proficient certification. She weaves Floortime into every occupational therapy session and coaches parents to use it in everyday routines." },
-    { name: "Valerie Navis", title: "COTA/L, DIR-Basic", photo: res.valeriePhoto, bio: "Valerie is a certified occupational therapy assistant, certified in DIR Floortime at the DIR-Basic level. She follows each child's lead and turns their interests into playful opportunities for connection and growth." },
+    { name: "Valerie Navis", title: "COTA/L, DIR-Basic", photo: res.valeriePhoto, bio: "Valerie is certified in DIR Floortime at the DIR-Basic level. She follows each child's lead and turns their interests into playful opportunities for connection and growth." },
   ];
   const places = [
     { t: "In your home or community", d: "Murfreesboro, Smyrna, La Vergne, and across Rutherford County. Floortime works best where your child is most comfortable." },

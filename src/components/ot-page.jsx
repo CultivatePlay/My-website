@@ -33,7 +33,7 @@
 
   const team = [
     { name: "Alyssa Engel", title: "OTD, OTR/L, DIR-Proficient", photo: res.alyssaPhoto, bio: "Alyssa founded Cultivate Play in 2024 in response to a lack of neurodiversity-affirming providers in Middle Tennessee. She earned her Occupational Therapy Doctorate from the University of Tennessee, Chattanooga, and specializes in strengths-based care for autistic, ADHD, and PDA kids. She is a certified DIR Floortime provider and an ADHDer herself." },
-    { name: "Valerie Navis", title: "COTA/L, DIR-Basic", photo: res.valeriePhoto, bio: "Valerie is a certified occupational therapy assistant who believes the best therapy happens when children feel seen, heard, and excited to play. She uses a child-led approach to turn each child's interests into opportunities for growth. She is certified in DIR Floortime at the DIR-Basic level." },
+    { name: "Valerie Navis", title: "COTA/L, DIR-Basic", photo: res.valeriePhoto, bio: "Valerie believes the best therapy happens when children feel seen, heard, and excited to play. She uses a child-led approach to turn each child's interests into opportunities for growth. She is certified in DIR Floortime at the DIR-Basic level." },
   ];
 
   function Page() {
