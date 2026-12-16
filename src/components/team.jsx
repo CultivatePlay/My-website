@@ -13,11 +13,11 @@ const CPPeople = [
   },
   {
     name: "Valerie Navis",
-    title: "COTA/L",
-    role: "Certified Occupational Therapy Assistant",
+    title: "COTA/L, DIR-Basic",
+    role: "Certified Occupational Therapy Assistant · DIR-Basic",
     tint: "lavender",
     photo: (window.__resources && window.__resources.valeriePhoto) || "assets/valerie-navis.jpg",
-    bio: "Valerie is passionate about helping children grow through play. She believes the best therapy happens when children feel seen, heard, and excited to play. She uses a child-led, play-based approach to meet each child where they are, turning their interests into opportunities for growth. Her goal is to create a supportive, fun environment where kids can build skills, confidence, and independence, and be themselves.",
+    bio: "Valerie is passionate about helping children grow through play. She believes the best therapy happens when children feel seen, heard, and excited to play. She uses a child-led, play-based approach to meet each child where they are, turning their interests into opportunities for growth. Valerie is certified in DIR Floortime at the DIR-Basic level, so connection and your child's lead guide every session. Her goal is to create a supportive, fun environment where kids can build skills, confidence, and independence, and be themselves.",
   },
 ];
 

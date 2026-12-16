@@ -43,6 +43,11 @@ function CPFloortimePage() {
     { t: "Just-right challenge", d: "Once your child is engaged, we add playful problems to solve so they can grow at their own pace." },
   ];
   const helps = ["Autism", "ADHD", "PDA (Persistent Drive for Autonomy)", "Developmental delays", "Down syndrome", "Sensory processing differences", "Social and emotional development", "Communication and connection"];
+  const res = window.__resources || {};
+  const team = [
+    { name: "Alyssa Engel", title: "OTD, OTR/L, DIR-Proficient", photo: res.alyssaPhoto, bio: "Alyssa founded Cultivate Play and holds the DIR-Proficient certification. She weaves Floortime into every occupational therapy session and coaches parents to use it in everyday routines." },
+    { name: "Valerie Navis", title: "COTA/L, DIR-Basic", photo: res.valeriePhoto, bio: "Valerie is a certified occupational therapy assistant, certified in DIR Floortime at the DIR-Basic level. She follows each child's lead and turns their interests into playful opportunities for connection and growth." },
+  ];
   const places = [
     { t: "In your home or community", d: "Murfreesboro, Smyrna, La Vergne, and across Rutherford County. Floortime works best where your child is most comfortable." },
     { t: "Our Murfreesboro office", d: "1810 Ward Drive, Ste 101, Murfreesboro, TN 37129." },
@@ -184,6 +189,29 @@ function CPFloortimePage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Team */}
+      <section id="floortime-team" style={{ background: "var(--surface-page)" }}>
+        <div className="cp-section-pad" style={{ maxWidth: "var(--container-xl)", margin: "0 auto", padding: "var(--space-24) var(--space-6)" }}>
+          <div style={{ maxWidth: 680, marginBottom: "var(--space-10)" }}>
+            <CPEyebrow>Your Floortime team</CPEyebrow>
+            <h2 style={{ fontSize: "var(--text-4xl)", margin: 0 }}>DIR-certified providers</h2>
+          </div>
+          <div className="cp-grid-2" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "var(--space-8)" }}>
+            {team.map((p) => (
+              <div key={p.name} style={{ display: "flex", gap: "var(--space-5)", alignItems: "flex-start", background: "var(--white)", border: "1.5px solid var(--ink-200)", borderRadius: "var(--radius-xl)", padding: "var(--space-6)" }}>
+                <img src={p.photo} alt={p.name + ", " + p.title} style={{ width: 96, height: 96, borderRadius: "50%", objectFit: "cover", flex: "none" }} />
+                <div style={{ minWidth: 0 }}>
+                  <h3 style={{ fontSize: "var(--text-xl)", margin: "0 0 2px" }}>{p.name}</h3>
+                  <p style={{ fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--ink-500)", margin: "0 0 var(--space-3)" }}>{p.title}</p>
+                  <p style={{ fontSize: "var(--text-sm)", color: "var(--ink-600)", lineHeight: 1.6, margin: 0 }}>{p.bio}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p style={{ fontSize: "var(--text-sm)", color: "var(--ink-600)", margin: "var(--space-6) 0 0" }}><a href="/team/" style={{ fontWeight: 700, color: "var(--green-700)" }}>Meet the whole team</a></p>
         </div>
       </section>
 
